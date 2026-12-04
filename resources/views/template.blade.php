@@ -49,7 +49,7 @@
         ['2025-07', 'Jul 2025 até hoje', 'Engenheiro de Software Back-end Sênior', 'Atlas Technologies · Cadastro e segurança de acesso', 'Segurança de autenticação, verificação de identidade por vídeo com AWS Rekognition, OTP com troca automática de provedor e testes A/B atrás de feature flags.'],
         ['2021-07', 'Jul 2021 a Jul 2025', 'Engenheiro de Software Back-end', 'Atlas Technologies · Painel do anunciante', 'Planos e assinaturas, exclusão de conta com retenção, gamificação e integrações com Movidesk, RD Station e OneSignal.'],
         ['2019-01', 'Jan 2019 até hoje', 'Desenvolvedor Full-stack e responsável técnico', 'Freelance', 'Sistemas web de ponta a ponta para clientes, do levantamento de requisitos ao deploy e ao monitoramento.'],
-        ['2021-03', 'Mar a Jul 2021', 'Analista e desenvolvedor', 'SectoTech e TAGSELL (contratos)', 'Sistema de gestão jurídica em CakePHP e manutenção de um sistema de controle de gastos com publicidade.'],
+        ['2021-03', 'Mar a Jul 2021', 'Analista e desenvolvedor', 'SectoTech e TAGSELL', 'Sistema de gestão jurídica em CakePHP e manutenção de um sistema de controle de gastos com publicidade.'],
         ['2019-03', 'Mar a Ago 2019', 'Programador pleno', 'Contabilix Contabilidade Online', 'Novos módulos, correções na emissão de notas fiscais, relatórios e integrações.'],
         ['2016-02', 'Fev 2016 a Mar 2019', 'Desenvolvedor júnior', 'Web-Simples', 'Sites institucionais, e-commerce, portais e dashboards em PHP, inclusive projetos legados em 5.x.'],
     ];
@@ -382,7 +382,13 @@
                                 <li class="animate flex flex-col sm:relative border border-neutral-200 bg-neutral-50 rounded-2xl p-5 sm:before:absolute sm:before:top-1 sm:before:w-4 sm:before:h-4 sm:before:rounded-full sm:before:-left-10 sm:before:z-[1] before:bg-yellow-600">
                                     <h4 class="text-base font-semibold tracking-wide text-neutral-800 sm:text-lg">{{ $role }}</h4>
                                     <p class="text-sm text-neutral-700">{{ $place }}</p>
-                                    <time datetime="{{ $iso }}" class="text-xs text-yellow-700 font-semibold tracking-wide uppercase mt-1">{{ $period }}</time>
+                                    @php($contract = $heading === 'Experiências' && ! preg_match('/Contabilix|Web-Simples/', $place))
+                                    <div class="flex flex-wrap items-center gap-2 mt-1">
+                                        <time datetime="{{ $iso }}" class="text-xs text-yellow-700 font-semibold tracking-wide uppercase">{{ $period }}</time>
+                                        @if ($contract)
+                                            <span class="text-xs font-semibold bg-neutral-800 text-yellow-500 px-2 py-0.5 rounded-md">Contrato</span>
+                                        @endif
+                                    </div>
                                     <p class="mt-2 text-sm text-neutral-600 leading-relaxed">{{ $text }}</p>
                                 </li>
                             @endforeach
