@@ -189,7 +189,7 @@
                         back-end sênior.
                     </h1>
                     <p class="mt-4 text-neutral-300 text-lg max-w-xl">
-                        PHP e Laravel em produto de alto tráfego, com foco em segurança de autenticação, verificação de identidade e pagamentos.
+                        PHP e Laravel com experiência comprovada em produtos de alto tráfego, com foco em segurança de autenticação, verificação de identidade e pagamentos.
                     </p>
                     <p id="text" class="mt-3 text-yellow-500/90 text-base min-h-[1.75rem]" data-text="{{ $typed }}">{{ $typed }}</p>
                     <div class="flex flex-wrap gap-3 mt-8">
@@ -244,7 +244,7 @@
                     Olá, sou o <span class="text-yellow-700">Alexandre Schielke</span>.
                 </h2>
                 <p class="text-neutral-600 leading-relaxed lg:text-lg">
-                    Sou engenheiro de software back-end, com cerca de 10 anos de carreira e mais de 5 em produto de alto tráfego na Atlas Technologies. Hoje atuo no time de cadastro e segurança de acesso: verificação de identidade por vídeo com AWS Rekognition, autenticação com OTP, limite de tentativas e trilha de auditoria de login, e testes A/B atrás de feature flags.
+                    Sou engenheiro de software back-end, com cerca de 10 anos de carreira, com experiência comprovada em produtos de alto tráfego. Hoje atuo no time de cadastro e segurança de acesso: verificação de identidade por vídeo com AWS Rekognition, autenticação com OTP, limite de tentativas e trilha de auditoria de login, e testes A/B atrás de feature flags.
                 </p>
                 <p class="text-neutral-600 leading-relaxed lg:text-lg mt-4">
                     Fora da empresa, desenvolvo e opero sistemas de ponta a ponta para clientes: e-commerce com Pix e cartão, PDV com controle de estoque e portais com painel administrativo, do código ao deploy e ao monitoramento.
