@@ -46,7 +46,7 @@
     ];
 
     $experience = [
-        ['2025-07', 'Jul 2025 até hoje', 'Engenheiro de Software Back-end Sênior', 'Atlas Technologies · Cadastro e segurança de acesso', 'Segurança de autenticação, verificação de identidade por vídeo com AWS Rekognition, OTP com troca automática de provedor e testes A/B atrás de feature flags.'],
+        ['2025-07', 'Jul 2025', 'Engenheiro de Software Back-end Sênior', 'Atlas Technologies · Cadastro e segurança de acesso', 'Segurança de autenticação, verificação de identidade por vídeo com AWS Rekognition, OTP com troca automática de provedor e testes A/B atrás de feature flags.'],
         ['2021-07', 'Jul 2021 a Jul 2025', 'Engenheiro de Software Back-end', 'Atlas Technologies · Painel do anunciante', 'Planos e assinaturas, exclusão de conta com retenção, gamificação e integrações com Movidesk, RD Station e OneSignal.'],
         ['2019-01', 'Jan 2019 até hoje', 'Desenvolvedor Full-stack e responsável técnico', 'Freelance', 'Sistemas web de ponta a ponta para clientes, do levantamento de requisitos ao deploy e ao monitoramento.'],
         ['2021-03', 'Mar a Jul 2021', 'Analista e desenvolvedor', 'SectoTech e TAGSELL', 'Sistema de gestão jurídica em CakePHP e manutenção de um sistema de controle de gastos com publicidade.'],
