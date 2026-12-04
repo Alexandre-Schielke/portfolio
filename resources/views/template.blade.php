@@ -319,7 +319,7 @@
                 <h2 id="projects-heading" class="text-white text-2xl lg:text-4xl font-bold">
                     O que já <span class="text-yellow-600">construí</span>.
                 </h2>
-                <p class="text-neutral-400 mt-3 max-w-2xl mx-auto">Soluções entregues para clientes. Os projetos não são citados por nome, e posso detalhar cada um em conversa.</p>
+                <p class="text-neutral-400 mt-3 max-w-2xl mx-auto">Soluções entregues para clientes e para o meu empregador. Os projetos não são citados por nome, e posso detalhar cada um em conversa.</p>
             </div>
 
             <ul class="grid gap-6 md:grid-cols-2" role="list">
@@ -341,9 +341,19 @@
                 @endforeach
             </ul>
 
-            <p class="text-center mt-10">
+            <aside class="mt-10 max-w-3xl mx-auto flex gap-4 items-start border border-yellow-600/60 bg-yellow-600/10 rounded-2xl p-5 md:p-6" aria-labelledby="private-heading">
+                <span class="grid place-items-center shrink-0 w-11 h-11 rounded-xl bg-yellow-600/20 text-yellow-500" aria-hidden="true">
+                    <i class="fa-solid fa-lock text-lg"></i>
+                </span>
+                <div>
+                    <h3 id="private-heading" class="text-white font-bold text-lg">Quase todo o meu trabalho está em repositórios privados</h3>
+                    <p class="text-neutral-300 text-sm leading-relaxed mt-1">Os projetos em que atuo são de clientes e da empresa onde trabalho, e por isso o código não é público. Meu GitHub tem poucos repositórios abertos e não reflete o volume do que eu entrego. Posso explicar a arquitetura e as decisões de cada projeto em uma conversa.</p>
+                </div>
+            </aside>
+
+            <p class="text-center mt-8">
                 <a href="{{ $gh }}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-yellow-500 hover:text-yellow-400 font-semibold transition-colors">
-                    Ver meu GitHub <i class="fa-solid fa-arrow-up-right-from-square text-sm" aria-hidden="true"></i>
+                    Ver os repositórios públicos no GitHub <i class="fa-solid fa-arrow-up-right-from-square text-sm" aria-hidden="true"></i>
                 </a>
             </p>
         </div>
