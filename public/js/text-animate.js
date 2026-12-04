@@ -1,20 +1,17 @@
-const el = document.querySelector("#text");
-const text = '"A única maneira de fazer um ótimo trabalho é amar o que você faz"\n- Steve Jobs';
-const  interval = 40;
+const typedEl = document.querySelector("#text");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+if (typedEl && !reducedMotion) {
+    const text = typedEl.dataset.text || typedEl.textContent;
+    const interval = 40;
+    let index = 0;
 
-function showtext(el, text, interval) {
-    const char = text.split("").reverse();
+    typedEl.setAttribute("aria-label", text);
+    typedEl.textContent = "";
 
-    const type = setInterval(() => {
-        if (!char.length) {
-            return clearInterval(type);
-        }
-
-        const next = char.pop();
-
-        el.innerHTML += next
-    },interval);
+    const timer = setInterval(() => {
+        typedEl.textContent += text.charAt(index);
+        index += 1;
+        if (index >= text.length) clearInterval(timer);
+    }, interval);
 }
-
-showtext(el, text, interval)

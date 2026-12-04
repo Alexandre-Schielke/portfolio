@@ -26,13 +26,43 @@
     transform: translate(0, 0);
 }
 
-/*####  Animação dos cards de habilidades  ####*/
-.cards-skill :nth-child(2) {
-    transition-delay: 400ms;
+/*####  Animação dos cards de habilidades (escalonada por coluna)  ####*/
+.cards-skill > li:nth-child(3n + 2) {
+    transition-delay: 150ms;
 }
 
-.cards-skill :nth-child(3) {
-    transition-delay: 700ms;
+.cards-skill > li:nth-child(3n + 3) {
+    transition-delay: 300ms;
+}
+
+/*####  Link de pular para o conteúdo  ####*/
+.skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -4rem;
+    z-index: 100;
+    background: #ca8a04;
+    color: #171717;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: top 0.15s;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+/*####  Seção ativa na navegação  ####*/
+.nav-link[aria-current="true"] {
+    color: #eab308;
+}
+
+/*####  Foco visível  ####*/
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #eab308;
+    outline-offset: 3px;
 }
 
 /*####  Botão para voltar ao topo  ####*/
