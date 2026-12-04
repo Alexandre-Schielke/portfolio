@@ -26,13 +26,14 @@
         ['fa-shield-halved', 'Segurança e identidade', ['Limite de tentativas', 'OTP e 2FA', 'Auditoria de login', 'OWASP', 'AWS Rekognition', 'Liveness e face match']],
         ['fa-credit-card', 'Pagamentos e integrações', ['Pix e cartão', 'Webhooks', 'Estorno e chargeback', 'Assinaturas', 'SMS e WhatsApp com fallback']],
         ['fa-chart-line', 'Infra e observabilidade', ['Docker', 'GitHub Actions', 'VPS Linux e Caddy', 'ELK', 'Grafana e Loki', 'Deploy com backup']],
-        ['fa-robot', 'IA no desenvolvimento', ['Claude Code', 'Agentes com escopo fechado', 'Regras por projeto', 'Revisão independente', 'Documentação viva']],
+        ['fa-robot', 'IA no desenvolvimento', ['Claude Code', 'Agentes com escopo fechado', 'Skills', 'MCP', 'Regras por projeto', 'Revisão independente', 'Documentação viva']],
         ['fa-palette', 'Front-end (complementar)', ['Blade e Livewire', 'Tailwind CSS', 'Vite', 'JavaScript', 'Vue.js', 'HTML e CSS']],
     ];
 
     $ai = [
         ['A IA investiga, eu decido', 'Delego investigação, documentação e conferência. Commit, deploy e qualquer ação externa passam sempre por mim.'],
-        ['Agentes com escopo fechado', 'Um agente investiga bugs, outro documenta. Cada um só escreve em uma pasta e nenhum altera código sozinho.'],
+        ['Agentes e skills com escopo fechado', 'Um agente investiga bugs, outro documenta. Cada um só escreve em uma pasta e nenhum altera código sozinho. Skills guardam os procedimentos que se repetem.'],
+        ['Skills para o que se repete', 'Procedimentos recorrentes viram skills reutilizáveis: a IA segue o mesmo passo a passo em qualquer projeto, sem eu repetir a instrução.'],
         ['Hipótese não é fato', 'Um sintoma não é um bug. Achado só vira documento depois de confirmado no código.'],
         ['Correção vira regra', 'Quando a IA erra, a correção vira uma regra escrita no projeto e o erro não se repete.'],
     ];
@@ -111,7 +112,7 @@
         'address' => ['@type' => 'PostalAddress', 'addressLocality' => 'Belém', 'addressRegion' => 'PA', 'addressCountry' => 'BR'],
         'worksFor' => ['@type' => 'Organization', 'name' => 'Atlas Technologies'],
         'sameAs' => [$gh, $li],
-        'knowsAbout' => ['PHP', 'Laravel', 'MySQL', 'Docker', 'AWS Rekognition', 'Segurança de aplicações', 'Integração de pagamentos', 'Observabilidade'],
+        'knowsAbout' => ['PHP', 'Laravel', 'MySQL', 'Docker', 'AWS Rekognition', 'Segurança de aplicações', 'Integração de pagamentos', 'Observabilidade', 'Claude Code', 'Agentes de IA', 'Skills', 'MCP'],
     ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
     </script>
 
@@ -296,10 +297,10 @@
                 <h2 id="ai-heading" class="text-neutral-800 text-2xl lg:text-4xl font-bold">
                     Como trabalho com <span class="text-yellow-700">IA</span>.
                 </h2>
-                <p class="text-neutral-600 mt-3 max-w-2xl mx-auto">Trato a IA como uma equipe rápida que precisa de regras. Ela acelera, mas a responsabilidade pelo código continua sendo de quem faz o merge.</p>
+                <p class="text-neutral-600 mt-3 max-w-2xl mx-auto">Trato a IA como uma equipe rápida que precisa de regras. Trabalho com Claude Code, agentes, skills e MCP. Ela acelera, mas a responsabilidade pelo código continua sendo de quem faz o merge.</p>
             </div>
 
-            <ol class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <ol class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 @foreach ($ai as $i => [$title, $text])
                     <li class="animate relative bg-neutral-50 border border-neutral-200 rounded-2xl p-6">
                         <span class="text-yellow-700 font-bold text-sm tabular-nums">0{{ $i + 1 }}</span>
