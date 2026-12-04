@@ -67,7 +67,7 @@
     ];
 
     $pageTitle = 'Alexandre Schielke | Engenheiro de Software Back-end Sênior';
-    $pageDescription = 'Engenheiro de software back-end sênior em PHP e Laravel. Segurança de autenticação, verificação de identidade, pagamentos e observabilidade. Belém, PA, remoto.';
+    $pageDescription = 'Engenheiro de software back-end sênior em PHP e Laravel. Segurança de autenticação, verificação de identidade, pagamentos e observabilidade. Pelotas, RS, remoto.';
     $typed = 'Segurança, identidade e pagamentos, do código ao deploy.';
 @endphp
 <!doctype html>
@@ -109,7 +109,7 @@
         'url' => config('app.url'),
         'image' => asset('image/fotopng.png'),
         'description' => $pageDescription,
-        'address' => ['@type' => 'PostalAddress', 'addressLocality' => 'Belém', 'addressRegion' => 'PA', 'addressCountry' => 'BR'],
+        'address' => ['@type' => 'PostalAddress', 'addressLocality' => 'Pelotas', 'addressRegion' => 'RS', 'addressCountry' => 'BR'],
         'worksFor' => ['@type' => 'Organization', 'name' => 'Atlas Technologies'],
         'sameAs' => [$gh, $li],
         'knowsAbout' => ['PHP', 'Laravel', 'MySQL', 'Docker', 'AWS Rekognition', 'Segurança de aplicações', 'Integração de pagamentos', 'Observabilidade', 'Claude Code', 'Agentes de IA', 'Skills', 'MCP'],
@@ -182,7 +182,7 @@
                 <div class="w-full sm:w-3/5 md:w-[55%]">
                     <span class="inline-flex items-center gap-2 bg-yellow-600/10 border border-yellow-600/30 text-yellow-500 text-xs font-medium px-3 py-1 rounded-full mb-4">
                         <span class="w-1.5 h-1.5 rounded-full bg-yellow-500 animate-pulse" aria-hidden="true"></span>
-                        Belém, PA · Remoto · Disponível para projetos
+                        Pelotas, RS · Remoto · Disponível para projetos
                     </span>
                     <h1 id="intro-heading" class="text-white text-3xl sm:text-4xl lg:text-6xl font-bold leading-tight">
                         <span class="text-yellow-600">Engenheiro de software</span><br>
@@ -418,7 +418,7 @@
 </button>
 
 <footer class="py-6 px-4 text-center bg-neutral-900 border-t border-neutral-800 text-neutral-400" role="contentinfo">
-    <p class="text-sm">&copy; {{ date('Y') }} Alexandre Schielke · Belém, PA ·
+    <p class="text-sm">&copy; {{ date('Y') }} Alexandre Schielke · Pelotas, RS ·
         <span class="text-yellow-600 font-medium">schielke<span class="text-yellow-500">.dev</span></span>
     </p>
 </footer>
