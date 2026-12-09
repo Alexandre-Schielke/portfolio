@@ -110,7 +110,6 @@
         'image' => asset('image/fotopng.png'),
         'description' => $pageDescription,
         'address' => ['@type' => 'PostalAddress', 'addressLocality' => 'Pelotas', 'addressRegion' => 'RS', 'addressCountry' => 'BR'],
-        'worksFor' => ['@type' => 'Organization', 'name' => 'Atlas Technologies'],
         'sameAs' => [$gh, $li],
         'knowsAbout' => ['PHP', 'Laravel', 'MySQL', 'Docker', 'AWS Rekognition', 'Segurança de aplicações', 'Integração de pagamentos', 'Observabilidade', 'Claude Code', 'Agentes de IA', 'Skills', 'MCP'],
     ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
