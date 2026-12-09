@@ -247,7 +247,7 @@
                     Sou engenheiro de software back-end, com cerca de 10 anos de carreira, com experiência comprovada em produtos de alto tráfego. Hoje atuo no time de cadastro e segurança de acesso: verificação de identidade por vídeo com AWS Rekognition, autenticação com OTP, limite de tentativas e trilha de auditoria de login, e testes A/B atrás de feature flags.
                 </p>
                 <p class="text-neutral-600 leading-relaxed lg:text-lg mt-4">
-                    Fora da empresa, desenvolvo e opero sistemas de ponta a ponta para clientes: e-commerce com Pix e cartão, PDV com controle de estoque e portais com painel administrativo, do código ao deploy e ao monitoramento.
+                    Desenvolvo e opero sistemas de ponta a ponta para clientes: e-commerce com Pix e cartão, PDV com controle de estoque e portais com painel administrativo, do código ao deploy e ao monitoramento.
                 </p>
 
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-10 border-t border-neutral-200 pt-10">
